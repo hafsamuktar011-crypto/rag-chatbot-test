@@ -1,0 +1,183 @@
+About Evangadi
+
+Evangadi Networks is a community of people who believe in collaboration and empowering one another to grow together.
+
+Evangadi was founded by alumni who wanted to help people learn coding and reduce economic inequality through education rather than handouts.
+
+The goal is simple: connect individuals with the digital-age skills needed to become technology professionals.
+
+Our Mission
+Help people learn coding and technology skills.
+Create opportunities for underserved communities.
+Bridge the gap between talent and employment.
+Provide affordable and accessible technology education.
+Contact Information
+Website: https://evangadi.com
+Email: support@evangadi.com
+Facebook: https://facebook.com/evangadi
+Instagram: https://instagram.com/evangaditech
+YouTube: Evangadi Tech
+Available Programs
+AI-Powered Full-Stack Application Development
+
+Duration: 6 Months
+
+Learn to build AI-powered full-stack applications from the ground up, covering:
+
+Phase 1: HTML & CSS
+Introduction to HTML
+Website structure
+CSS fundamentals
+Bootstrap basics
+Building responsive websites
+Phase 2: JavaScript
+JavaScript fundamentals
+DOM manipulation
+ES6+ features
+Functions and algorithms
+APIs and asynchronous programming
+Phase 3: React
+React fundamentals
+Components and props
+State management
+Hooks
+React Router
+Phase 4: Node.js & Backend Development
+Express.js
+REST APIs
+Authentication
+Database integration
+Phase 5: Full-Stack Projects
+Frontend and backend integration
+Real-world project development
+Team collaboration
+Phase 6: AI Integration
+AI application architecture
+OpenAI integration
+Semantic search
+Prompt engineering
+Intelligent application development
+SharePoint Development
+
+Duration: 3 Months
+
+Phase 1: SharePoint Fundamentals
+SharePoint concepts
+Document libraries
+Lists and permissions
+Site management
+Phase 2: SharePoint Administration
+Workflows
+Automation
+PowerApps integration
+Site customization
+Phase 3: Advanced SharePoint
+SPFx development
+Power BI integration
+Extensions and deployment
+Enterprise solutions
+MuleSoft Development
+
+Duration: 3 Months
+
+Phase 1: Fundamentals
+API-led connectivity
+Anypoint Platform
+API design principles
+Phase 2: Integration Development
+Data transformation
+Error handling
+Flow design
+Integration patterns
+Phase 3: Enterprise Development
+CI/CD
+Deployment strategies
+GitHub integration
+Real-world enterprise projects
+Power BI Development
+
+Duration: 3 Months
+
+Phase 1: Data Analytics Foundations
+Data extraction
+Data transformation
+Data modeling
+DAX fundamentals
+Phase 2: Visualization
+Interactive dashboards
+Reports
+Storytelling with data
+Advanced visualizations
+Phase 3: Enterprise Analytics
+Publishing and sharing
+Governance
+Security
+Collaboration
+Software Quality Assurance (SQA)
+
+Duration: 3 Months
+
+Topics Covered
+Testing fundamentals
+Agile testing
+Test planning
+Manual testing
+API testing
+Cypress automation
+Performance testing
+QA capstone project
+Database Administration (DBA)
+
+Duration: 3 Months
+
+Topics Covered
+SQL Server fundamentals
+Database design
+Stored procedures
+SSRS reporting
+SSIS integration
+Backup and recovery
+Performance tuning
+High availability & disaster recovery
+Evangadi Advantages
+Hire and Empower Program
+
+Top-performing students can be hired immediately after graduation.
+
+Scholarship Opportunities
+
+Scholarships are available for students who qualify.
+
+Career Preparation
+Resume building
+Interview preparation
+Professional communication
+Workplace readiness
+Digital Literacy
+
+Students learn:
+
+Operating systems
+Internet fundamentals
+Productivity software
+Professional tools
+Frequently Asked Questions
+How do I register?
+
+Visit Evangadi's website and complete the registration process.
+
+Do I need prior experience?
+
+No. Beginners are welcome.
+
+Can I apply from outside Ethiopia?
+
+Yes. Online learning options are available.
+
+What payment methods are accepted?
+
+Contact Evangadi admissions for current payment options.
+
+How can I get support?
+
+Email: support@evangadi.com
