@@ -10,7 +10,7 @@ const router = express.Router();
 @desc Upload a .txt file, chunk, embed, and store in MySQL
 */
 
-router.post('/', postMysqlController);
+router.post('/', postMysqlController,postMysqlController);
 
 /**
 @route GET /api/mysql
