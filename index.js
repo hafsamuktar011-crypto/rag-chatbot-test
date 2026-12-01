@@ -20,7 +20,7 @@ try {
 const connection = await db.getConnection();
 // ...then immediately return it to the pool
 connection.release();
-
+console.log("DB connect succesfully")
 app.listen(port, () => {
   console.log(`RAG demo server running at http://localhost:${port}`);
 });
