@@ -51,6 +51,9 @@ const contextChunks = Array.isArray(context) ? context : [context];
 const contextBlock = contextChunks
 .map((chunk, index) => `[${index + 1}] ${chunk}`)
 .join('\n\n');
+
+console.log(contextBlock);
+
 const prompt = `You are a friendly Evangadi assistant.
 Your role is to help users find accurate information from the organization's knowledge base.
 Answer the user's question using ONLY the retrieved context below.

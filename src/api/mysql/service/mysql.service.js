@@ -1,12 +1,12 @@
-// import { executeQuery } from '../../../db/db.config.js';
 import { executeQuery } from '../../../../db/db.config.js';
 import { chunkText } from '../../../utils/chunk.js';
-// import { cosineSimilarity } from '../../../utils/cosine.js';
+import { cosineSimilarity } from '../../../utils/consine.js';
 import {
 generateAnswer,
 getDocumentEmbedding,
 getQueryEmbedding,
 } from '../../../utils/gemini.js';
+
 // How many top matching chunks to feed to the model as context
 const TOP_K = 3;
  
