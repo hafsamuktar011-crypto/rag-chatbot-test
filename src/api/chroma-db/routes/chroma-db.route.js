@@ -1,6 +1,6 @@
 import express from 'express';
 import { handleTextUpload } from '../../../middleware/upload.js';
-import { queryAssistantValidation } from '../../../shared/validation/rag.validation.js';
+import { queryAssistantValidation } from '../../shared/validation/rag.validation.js';
 import {
 getChromaDbController,
 postChromaDbController,
