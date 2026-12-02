@@ -1,5 +1,6 @@
 import { validationResult } from 'express-validator';
 import { StatusCodes } from 'http-status-codes';
+ 
 /**
 Runs after express-validator rules. Collects any validation failures and,
 if present, throws a single 400 error combining their messages.

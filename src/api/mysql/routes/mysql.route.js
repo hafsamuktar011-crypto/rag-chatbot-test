@@ -1,9 +1,10 @@
 import express from 'express';
-import { queryAssistantValidation } from '../../shared/validation/rag.validation.js';
+// import { queryAssistantValidation } from '../../shared/validation/rag.validation.js';
 import {
 getMysqlController,
 postMysqlController,
 } from '../controller/mysql.controller.js';
+
 import { handleTextUpload } from '../../../middleware/upload.js';
 const router = express.Router();
 /**
