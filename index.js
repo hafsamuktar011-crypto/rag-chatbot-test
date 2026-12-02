@@ -6,7 +6,7 @@ import { mainRouter } from './src/api/route.js';
 
 const app = express();
 
-
+// parse and extract the form data that come from user
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
 
