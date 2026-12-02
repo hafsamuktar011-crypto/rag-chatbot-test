@@ -75,6 +75,7 @@ return {
 });
 // Keep the TOP_K highest-scoring chunks as grounding context
 scored.sort((a, b) => b.score - a.score);
+
 const topMatches = scored.slice(0, TOP_K);
 const bestMatches = topMatches.map(match => match.content);
 
