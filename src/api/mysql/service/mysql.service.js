@@ -30,7 +30,7 @@ throw error;
 
 // embed and inser one chunk at a time
 
-for(const chnk of chunks){
+for(const chunk of chunks){
     const embedding=await getDocumentEmbedding(chunk)
     await executeQuery(
         'INSERT INTO handbook_page(content ,embedding)VALUES (?,?)',
