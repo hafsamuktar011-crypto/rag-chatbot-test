@@ -41,3 +41,51 @@ for(const chunk of chunks){
 }
 return {chunkCount:chunks.length,store:'mysql'};
 }
+
+
+/**
+Query: find the most similar stored chunks and ask the model to answer.
+MySQL has no vector search here, so we load all rows and compare in JS.
+@param {string} question
+*/
+export const queryMysqlService = async question => {
+const rows = await executeQuery(
+'SELECT content, embedding FROM handbook_pages',
+);
+if (!rows.length) {
+const error = new Error(
+'No documents indexed yet. POST a .txt file to /api/mysql first.',
+);
+error.statusCode = 404;
+throw error;
+}
+// Embed the question so we can compare it against every stored chunk
+const questionEmbedding = await getQueryEmbedding(question);
+
+//row 1 ->{row 1 ,score:0.3344}
+
+// Score every row by cosine similarity to the question
+const scored = rows.map(({ content, embedding }) => {
+const storeEmbedding =
+typeof embedding === 'string' ? JSON.parse(embedding) : embedding;
+return {
+  content,
+  score: cosineSimilarity(questionEmbedding, storeEmbedding),
+};
+});
+// Keep the TOP_K highest-scoring chunks as grounding context
+scored.sort((a, b) => b.score - a.score);
+const topMatches = scored.slice(0, TOP_K);
+const bestMatches = topMatches.map(match => match.content);
+
+// Feed all the top chunks to the model as context (array)
+const answer = await generateAnswer({ question, context: bestMatches });
+
+return {
+question,
+bestMatches: topMatches,
+score: Number(topMatches[0].score.toFixed(4)), // score of the closest chunk
+answer,
+store: 'mysql',
+};
+};

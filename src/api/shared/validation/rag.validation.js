@@ -6,5 +6,5 @@ export const queryAssistantValidation=[
        .trim()
        .notEmpty()
        .withMessage('quesry parameter "question" is required.')
-    validationErrorHandler.   
+    validationErrorHandler,   
 ]
