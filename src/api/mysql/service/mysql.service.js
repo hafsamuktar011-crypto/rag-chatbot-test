@@ -29,7 +29,7 @@ throw error;
 }
 
 
-// embed and inser one chunk at a time
+// embed and insert one chunk at a time
 
 for(const chunk of chunks){
     const embedding=await getDocumentEmbedding(chunk)
