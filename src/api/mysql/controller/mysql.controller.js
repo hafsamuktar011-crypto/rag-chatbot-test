@@ -15,7 +15,7 @@ export const postMysqlController = async (req, res, next) => {
 try {
 const text = getUploadedText(req);
 
-// console.log(chunkText(text));
+// console.log("chunk text",chunkText(text));
 
 const result = await ingestMysqlService(text);
 res.status(StatusCodes.CREATED).json({
