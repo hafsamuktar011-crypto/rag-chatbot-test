@@ -49,7 +49,8 @@ export const generateAnswer = async ({ question, context }) => {
 const contextChunks = Array.isArray(context) ? context : [context];
 // Number each chunk so the model can treat them as distinct sources
 const contextBlock = contextChunks
-.map((chunk, index) => [${index + 1}] ${chunk}).join('\n\n');
+.map((chunk, index) => `[${index + 1}] ${chunk}`)
+.join('\n\n');
 const prompt = `You are a friendly Evangadi assistant.
 Your role is to help users find accurate information from the organization's knowledge base.
 Answer the user's question using ONLY the retrieved context below.
@@ -72,7 +73,7 @@ User question:${question}
 
 answer:`;
 
-const result=await ai.models.generateContext({
+const result=await ai.models.generateContent({
     model:CHAT_MODEL,
     contents:prompt,
 })
