@@ -1,4 +1,5 @@
-import { executeQuery } from '../../../db/db.config.js';
+// import { executeQuery } from '../../../db/db.config.js';
+import { executeQuery } from '../../../../db/db.config.js';
 import { chunkText } from '../../../utils/chunk.js';
 // import { cosineSimilarity } from '../../../utils/cosine.js';
 import {
@@ -33,7 +34,7 @@ throw error;
 for(const chunk of chunks){
     const embedding=await getDocumentEmbedding(chunk)
     await executeQuery(
-        'INSERT INTO handbook_page(content ,embedding)VALUES (?,?)',
+        'INSERT INTO handbook_pages(content ,embedding)VALUES (?,?)',
         [chunk,JSON.stringify(embedding)]
 
     )
