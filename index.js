@@ -10,7 +10,7 @@ const app = express();
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
 
-app.use('api',mainRouter)
+app.use('/api',mainRouter)
 const port = process.env.PORT || 3799;
 
 // Verify the DB connection before accepting traffic, then start listening
