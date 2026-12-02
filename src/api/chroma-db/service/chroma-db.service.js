@@ -41,15 +41,15 @@ export const ingestChromaService = async text => {
 
     const chroma = getChromaClient();
 
-    try {
-        await chroma.heartbeat();
-    } catch {
-        const error = new Error(
-            'Chroma server is not running. Start it with: npx chroma run --path ./chroma-data',
-        );
-        error.statusCode = 503;
-        throw error;
-    }
+    // try {
+    //     await chroma.heartbeat();
+    // } catch {
+    //     const error = new Error(
+    //         'Chroma server is not running. Start it with: npx chroma run --path ./chroma-data',
+    //     );
+    //     error.statusCode = 503;
+    //     throw error;
+    // }
 
     // Start fresh each upload: drop the old collection if it exists
     try {
