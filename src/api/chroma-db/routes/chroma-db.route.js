@@ -11,6 +11,7 @@ const router = express.Router();
 @desc Upload a .txt file, chunk, embed, and store in ChromaDB
 */
 router.post('/', handleTextUpload, postChromaDbController);
+
 /**
 @route GET /api/chroma-db
 @desc Query the ChromaDB RAG assistant
