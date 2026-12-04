@@ -7,6 +7,7 @@ getQueryEmbedding,
 } from '../../../utils/gemini.js';
 // Collection (similar to a table) inside the Chroma server
 const collectionName = process.env.CHROMA_COLLECTION || 'evangadi-handbook';
+
 // How many top matching chunks to feed to the model as context
 const TOP_K = 3;
 // Cache the client; ChromaClient() defaults to the local server on :8000
