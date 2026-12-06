@@ -10,6 +10,7 @@ const customError = {
 statusCode: err.statusCode || StatusCodes.INTERNAL_SERVER_ERROR,
 message: err.message || 'Something went wrong. Please try again later.',
 };
+//return successful message
 return res.status(customError.statusCode).json({
 success: false,
 message: customError.message,
